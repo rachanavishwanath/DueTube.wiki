@@ -25,6 +25,8 @@
 | created_at      | datetime  | not_null                  |
 | updated_at      | datetime  | not_null                  |
 
+* index on uploader_id, unique: true
+
 ### views_table
 
 | column_name     | data_type | details                   |
@@ -34,6 +36,8 @@
 | count           | integer   | not_null                  |
 | created_at      | datetime  | not_null                  |
 | updated_at      | datetime  | not_null                  |
+
+* index on video_id, unique: true
 
 ### likes_table
 
