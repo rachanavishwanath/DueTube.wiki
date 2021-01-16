@@ -41,10 +41,15 @@
 |-----------------|-----------|---------------------------|
 | id              | integer   | not_null, primary_key     |
 | video_id        | integer   | not_null                  |
-| likes_count     | integer   | not_null                  |
-| dislikes_count  | integer   | not_null                  |
+| is_liked?       | boolean   | not_null                  |
+| liker_id        | integer   | not_null                  |
+| likeable_type   | string    | not_null                  |
+| likeable_id     | integer   | not_null                  |
 | created_at      | datetime  | not_null                  |
 | updated_at      | datetime  | not_null                  |
+
+likeable_type: can be video or comment
+likeable_id: references video_id or comment_id
 
 ### comments_table
 
@@ -53,8 +58,8 @@
 | id                 | integer   | not_null, primary_key     |
 | video_id           | integer   | not_null                  |
 | comment            | string    | not_null                  |
+| author_id          | integer   | not_null                  |
 | parent_comment_id  | string    | not_null                  |
-| dislikes_count     | integer   | not_null                  |
 | created_at         | datetime  | not_null                  |
 | updated_at         | datetime  | not_null                  |
 
