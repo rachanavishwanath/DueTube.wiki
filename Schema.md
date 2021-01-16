@@ -34,6 +34,7 @@
 | id              | integer   | not_null, primary_key     |
 | video_id        | integer   | not_null                  |
 | count           | integer   | not_null                  |
+| ip              | string    | not_null                  |
 | created_at      | datetime  | not_null                  |
 | updated_at      | datetime  | not_null                  |
 
