@@ -1,7 +1,7 @@
 Welcome to the DueTube wiki!
 
 Design documents:
-* [MVP List]()
+* [MVP List](https://github.com/rachanavishwanath/DueTube/wiki/MVP-Checklist)
 * [Schema]()
 * [Backend routes]()
 * [Sample state]()
