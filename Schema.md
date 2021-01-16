@@ -20,7 +20,8 @@
 |-----------------|-----------|---------------------------|
 | id              | integer   | not_null, primary_key     |
 | uploader_id     | integer   | not_null                  |
-| name            | string    | not_null                  |
+| title           | string    | not_null                  |
+| body            | string    | not_null                  |
 | created_at      | datetime  | not_null                  |
 | updated_at      | datetime  | not_null                  |
 
